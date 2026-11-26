@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Voting Machine.vcxproj" Id="fc21b720-d36a-46fb-8877-5130d383d885" />
+</Solution>
